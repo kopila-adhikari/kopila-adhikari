@@ -4,8 +4,8 @@
 ---
 
 <p align="center">
-  <img width="500px" height="350px" alt="kevin-horvat-Pyjp2zmxuLk-unsplash" src="https://github.com/user-attachments/assets/db020b98-421b-490d-a111-f89ffeeb0fad" />
- <img width="500px" height="333px" alt="kevin-ku-w7ZyuGYNpRQ-unsplash" src="https://github.com/user-attachments/assets/9aa16b90-6abd-4e8c-a2ea-a63d0b52801d" />
+  <img width="500px" height="350px" alt="kevin-horvat-Pyjp2zmxuLk-unsplash" src="https://github.com/user-attachments/assets/db020b98-421b-490d-a111-f89ffeeb0fad",width="49%" />
+ <img width="500px" height="333px" alt="kevin-ku-w7ZyuGYNpRQ-unsplash" src="https://github.com/user-attachments/assets/9aa16b90-6abd-4e8c-a2ea-a63d0b52801d",width="49%" />
 </p>
 
 ---
